@@ -1,0 +1,95 @@
+:root {
+  --brand: #0D8550;
+  --brand-ink: #0B7A47;
+  --accent: #0D8550;
+  --bg: #F3FAF6;
+  --card: #FFFFFF;
+  --text: #16241D;
+  --muted: #56665E;
+  --line: #DCEDE3;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --brand-ink: #6FD8A4;
+    --bg: #0F1813;
+    --card: #18241D;
+    --text: #EEF7F1;
+    --muted: #A2B5AA;
+    --line: #2A3B31;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--brand-ink); }
+header.hero {
+  background: var(--brand);
+  color: #fff;
+  padding: 48px 16px 40px;
+  text-align: center;
+}
+header.hero img {
+  width: 112px;
+  height: 112px;
+  border-radius: 26px;
+  box-shadow: 0 10px 30px rgba(4, 48, 26, 0.35);
+}
+header.hero h1 { margin: 16px 0 4px; font-size: 34px; letter-spacing: -0.02em; }
+header.hero p { margin: 0; font-size: 19px; opacity: 0.9; }
+nav.top {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 22px;
+}
+nav.top a {
+  color: #fff;
+  text-decoration: none;
+  padding: 7px 16px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.16);
+  font-weight: 600;
+  font-size: 15px;
+}
+nav.top a[aria-current="page"] { background: #fff; color: var(--brand); }
+main {
+  max-width: 720px;
+  margin: -20px auto 48px;
+  padding: 0 16px;
+}
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  padding: 28px 24px;
+  margin-bottom: 16px;
+}
+.card h2 { margin-top: 0; font-size: 22px; }
+.card h3 { font-size: 18px; margin: 24px 0 4px; }
+.card p, .card li { color: var(--text); }
+.muted { color: var(--muted); }
+.pill {
+  display: inline-block;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 700;
+  font-size: 13px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  letter-spacing: 0.02em;
+}
+ul.features { padding-left: 1.1em; }
+ul.features li { margin: 6px 0; }
+footer {
+  text-align: center;
+  color: var(--muted);
+  font-size: 14px;
+  padding: 0 16px 40px;
+}
